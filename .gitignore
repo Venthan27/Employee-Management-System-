@@ -1,0 +1,3 @@
+*.class
+.vscode/
+lib/mysql-connector-j.jar
